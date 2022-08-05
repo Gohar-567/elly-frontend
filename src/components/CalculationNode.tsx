@@ -187,3 +187,8 @@ export default CalculationNode;
               onClick={() => setShowForm(!showForm)}
               className="text-secondary hover:text-blue transition-colors font-medium"
             >
+              💬 Reply
+            </button>
+          </div>
+        )}
+
