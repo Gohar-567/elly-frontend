@@ -26,3 +26,9 @@ export interface Calculation {
   createdAt: Date;
   children: Calculation[];
 }
+
+export interface User {
+  id: string;
+  username: string;
+}
+
