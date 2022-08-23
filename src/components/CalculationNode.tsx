@@ -202,3 +202,8 @@ export default CalculationNode;
     </div>
   );
 };
+      </div>
+
+      {calculation.children && calculation.children.length > 0 && (
+        <div className="mt-2">
+          {calculation.children.map((child) => (
