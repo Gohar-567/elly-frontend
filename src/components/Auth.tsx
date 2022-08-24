@@ -108,3 +108,13 @@ export default Auth;
             <input
               id="password"
               type="password"
+              value={password}
+              onChange={(e) => setPassword(e.target.value)}
+              required
+              minLength={6}
+              className="w-full px-4 py-3 border border-border rounded-lg bg-white text-primary focus:outline-none focus:ring-2 focus:ring-blue focus:border-transparent transition-all"
+              placeholder="Enter your password"
+            />
+          </div>
+          {error && (
+            <div className="text-red bg-red/5 border border-red/20 px-4 py-3 rounded-lg text-sm">
