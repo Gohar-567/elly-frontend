@@ -207,3 +207,11 @@ export default CalculationNode;
       {calculation.children && calculation.children.length > 0 && (
         <div className="mt-2">
           {calculation.children.map((child) => (
+
+    try {
+      const numValue = parseFloat(number);
+      if (isNaN(numValue)) {
+        setError('Please enter a valid number');
+        return;
+      }
+
