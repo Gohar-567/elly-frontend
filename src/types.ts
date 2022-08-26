@@ -32,3 +32,9 @@ export interface User {
   username: string;
 }
 
+export enum OperationType {
+  ADD = 'add',
+  SUBTRACT = 'subtract',
+  MULTIPLY = 'multiply',
+  DIVIDE = 'divide',
+}
