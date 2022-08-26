@@ -160,3 +160,12 @@ export default CalculationTree;
               {error}
             </div>
           )}
+                      </div>
+                    </div>
+                  </div>
+
+                  <div className="p-6">
+                    <CalculationNode
+                      calculation={calc}
+                      onCalculationAdded={fetchCalculations}
+                      isRoot={true}
