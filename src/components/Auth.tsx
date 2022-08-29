@@ -118,3 +118,8 @@ export default Auth;
           </div>
           {error && (
             <div className="text-red bg-red/5 border border-red/20 px-4 py-3 rounded-lg text-sm">
+              {error}
+            </div>
+          )}
+          <button
+            type="submit"
