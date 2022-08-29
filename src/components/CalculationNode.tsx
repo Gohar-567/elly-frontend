@@ -215,3 +215,11 @@ export default CalculationNode;
         return;
       }
 
+      await calculationsAPI.create({
+        parentId: calculation.id,
+        operation,
+        number: numValue,
+      });
+
+      setNumber('');
+      setShowForm(false);
