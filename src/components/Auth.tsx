@@ -123,3 +123,13 @@ export default Auth;
           )}
           <button
             type="submit"
+    setError('');
+    setLoading(true);
+
+    try {
+      const response = isLogin
+        ? await authAPI.login({ username, password })
+        : await authAPI.register({ username, password });
+      
+      login(response.token, response.user);
+      navigate('/');
