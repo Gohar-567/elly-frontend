@@ -73,3 +73,13 @@ describe('Auth Component', () => {
     jest.clearAllMocks();
   });
 
+    expect(screen.getByRole('heading', { name: 'Register' })).toBeInTheDocument();
+  });
+
+  it('submits login form with valid data', async () => {
+    mockLogin.mockResolvedValue({
+      token: 'test-token',
+      user: { id: '1', username: 'testuser' },
+    });
+
+    render(
