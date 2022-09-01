@@ -223,3 +223,13 @@ export default CalculationNode;
 
       setNumber('');
       setShowForm(false);
+
+const CalculationNode: React.FC<CalculationNodeProps> = ({ 
+  calculation, 
+  onCalculationAdded,
+  isRoot = false,
+}) => {
+  const [showForm, setShowForm] = useState(false);
+  const [operation, setOperation] = useState<OperationType>(OperationType.ADD);
+  const [number, setNumber] = useState('');
+  const [error, setError] = useState('');
