@@ -233,3 +233,12 @@ const CalculationNode: React.FC<CalculationNodeProps> = ({
   const [operation, setOperation] = useState<OperationType>(OperationType.ADD);
   const [number, setNumber] = useState('');
   const [error, setError] = useState('');
+              </button>
+            </div>
+            {error && (
+              <div className="text-red text-xs bg-red/5 border border-red/20 px-3 py-2 rounded">
+                {error}
+              </div>
+            )}
+          </form>
+        )}
