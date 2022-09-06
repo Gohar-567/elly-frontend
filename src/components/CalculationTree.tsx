@@ -169,3 +169,9 @@ export default CalculationTree;
                       calculation={calc}
                       onCalculationAdded={fetchCalculations}
                       isRoot={true}
+    setError('');
+    setSubmitLoading(true);
+
+    try {
+      const numValue = parseFloat(startNumber);
+      if (isNaN(numValue)) {
