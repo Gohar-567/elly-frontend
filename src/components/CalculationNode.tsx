@@ -242,3 +242,8 @@ const CalculationNode: React.FC<CalculationNodeProps> = ({
             )}
           </form>
         )}
+  const getInitials = (username: string): string => {
+    return username.slice(0, 2).toUpperCase();
+  };
+
+  const getGradient = (username: string): string => {
