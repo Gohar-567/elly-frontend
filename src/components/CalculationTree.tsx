@@ -175,3 +175,12 @@ export default CalculationTree;
     try {
       const numValue = parseFloat(startNumber);
       if (isNaN(numValue)) {
+      {isAuthenticated && (
+        <div className="px-6 py-6 bg-white border-b border-border">
+          <button 
+            onClick={() => setShowStartForm(!showStartForm)}
+            className="px-6 py-2.5 bg-primary text-white rounded-full font-bold hover:bg-primary/90 transition-colors text-sm shadow-sm"
+          >
+            {showStartForm ? 'Cancel' : '+ Start New Discussion'}
+          </button>
+
