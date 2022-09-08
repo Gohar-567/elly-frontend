@@ -133,3 +133,8 @@ export default Auth;
       
       login(response.token, response.user);
       navigate('/');
+        <p className="mt-6 text-center text-secondary text-sm">
+          {isLogin ? "Don't have an account? " : 'Already have an account? '}
+          <button
+            type="button"
+            onClick={() => {
