@@ -184,3 +184,12 @@ export default CalculationTree;
             {showStartForm ? 'Cancel' : '+ Start New Discussion'}
           </button>
 
+                    />
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        )}
+      </div>
+    </div>
