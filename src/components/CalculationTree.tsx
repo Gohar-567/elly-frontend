@@ -193,3 +193,11 @@ export default CalculationTree;
         )}
       </div>
     </div>
+                required
+                className="flex-1 px-4 py-3 border border-border rounded-lg bg-white text-primary focus:outline-none focus:ring-2 focus:ring-blue focus:border-transparent transition-all"
+              />
+              <button 
+                type="submit" 
+                disabled={submitLoading}
+                className="px-6 py-3 bg-blue text-white rounded-full font-bold hover:bg-blue-hover disabled:bg-gray-300 disabled:text-gray-500 transition-colors text-sm shadow-sm"
+              >
