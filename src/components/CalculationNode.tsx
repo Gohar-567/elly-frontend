@@ -255,3 +255,10 @@ const CalculationNode: React.FC<CalculationNodeProps> = ({
   };
 
   return (
+            <CalculationNode
+              key={child.id}
+              calculation={child}
+              onCalculationAdded={onCalculationAdded}
+              isRoot={false}
+            />
+          ))}
