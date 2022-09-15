@@ -32,3 +32,10 @@ export const calculationsAPI = {
 
 export const calculationsAPI = {
   getAll: async () => {
+  register: async (data: { username: string; password: string }) => {
+    const response = await axios.post(`${API_BASE_URL}/auth/register`, data);
+    return response.data;
+  },
+  login: async (data: { username: string; password: string }) => {
+    const response = await axios.post(`${API_BASE_URL}/auth/login`, data);
+    return response.data;
