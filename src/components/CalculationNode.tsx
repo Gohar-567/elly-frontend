@@ -247,3 +247,11 @@ const CalculationNode: React.FC<CalculationNodeProps> = ({
   };
 
   const getGradient = (username: string): string => {
+      'from-orange-400 to-orange-600',
+      'from-teal-400 to-teal-600',
+    ];
+    const index = username.charCodeAt(0) % gradients.length;
+    return gradients[index];
+  };
+
+  return (
