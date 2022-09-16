@@ -262,3 +262,10 @@ const CalculationNode: React.FC<CalculationNodeProps> = ({
               isRoot={false}
             />
           ))}
+  const [loading, setLoading] = useState(false);
+  const { isAuthenticated } = useAuth();
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setError('');
+    setLoading(true);
