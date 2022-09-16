@@ -71,3 +71,13 @@ export const useAuth = () => {
 
 export const useAuth = () => {
   const context = useContext(AuthContext);
+    localStorage.setItem('user', JSON.stringify(newUser));
+    setToken(newToken);
+    setUser(newUser);
+  };
+
+  const logout = () => {
+    localStorage.removeItem('token');
+    localStorage.removeItem('user');
+    setToken(null);
+    setUser(null);
