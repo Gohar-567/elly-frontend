@@ -201,3 +201,11 @@ export default CalculationTree;
                 disabled={submitLoading}
                 className="px-6 py-3 bg-blue text-white rounded-full font-bold hover:bg-blue-hover disabled:bg-gray-300 disabled:text-gray-500 transition-colors text-sm shadow-sm"
               >
+          {showStartForm && (
+            <form onSubmit={handleStartNumber} className="flex gap-3 mt-4 max-w-lg">
+              <input
+                type="number"
+                step="any"
+                value={startNumber}
+                onChange={(e) => setStartNumber(e.target.value)}
+                placeholder="Enter starting number"
