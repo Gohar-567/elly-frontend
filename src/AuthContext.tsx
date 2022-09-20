@@ -81,3 +81,8 @@ export const useAuth = () => {
     localStorage.removeItem('user');
     setToken(null);
     setUser(null);
+  if (context === undefined) {
+    throw new Error('useAuth must be used within an AuthProvider');
+  }
+  return context;
+};
