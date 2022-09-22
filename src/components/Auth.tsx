@@ -138,3 +138,13 @@ export default Auth;
           <button
             type="button"
             onClick={() => {
+import React, { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
+import { authAPI } from '../api';
+import { useAuth } from '../AuthContext';
+
+const Auth: React.FC = () => {
+  const [isLogin, setIsLogin] = useState(true);
+  const [username, setUsername] = useState('');
+  const [password, setPassword] = useState('');
+  const [error, setError] = useState('');
