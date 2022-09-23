@@ -28,3 +28,9 @@ module.exports = {
     "./src/**/*.{js,jsx,ts,tsx}",
   ],
   theme: {
+    extend: {
+      colors: {
+        'primary': '#0f1419',
+        'secondary': '#536471',
+        'border': '#eff3f4',
+        'hover': '#f7f9f9',
