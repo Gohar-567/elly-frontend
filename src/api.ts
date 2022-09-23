@@ -39,3 +39,9 @@ export const calculationsAPI = {
   login: async (data: { username: string; password: string }) => {
     const response = await axios.post(`${API_BASE_URL}/auth/login`, data);
     return response.data;
+import React from 'react';
+import axios from 'axios';
+
+const API_BASE_URL = process.env.REACT_APP_API_URL || '/api';
+
+export const authAPI = {
