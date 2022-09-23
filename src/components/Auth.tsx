@@ -148,3 +148,12 @@ const Auth: React.FC = () => {
   const [username, setUsername] = useState('');
   const [password, setPassword] = useState('');
   const [error, setError] = useState('');
+              id="username"
+              type="text"
+              value={username}
+              onChange={(e) => setUsername(e.target.value)}
+              required
+              minLength={3}
+              className="w-full px-4 py-3 border border-border rounded-lg bg-white text-primary focus:outline-none focus:ring-2 focus:ring-blue focus:border-transparent transition-all"
+              placeholder="Enter your username"
+            />
