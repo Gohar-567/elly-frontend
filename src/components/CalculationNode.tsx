@@ -277,3 +277,10 @@ const CalculationNode: React.FC<CalculationNodeProps> = ({
           ) : (
             <div className="flex items-center gap-3">
               <div className="text-sm font-semibold text-green bg-green/10 px-3 py-1 rounded-full">Starting number</div>
+              <div className="flex items-center gap-2 bg-gradient-to-r from-green/10 to-blue/10 px-6 py-3 rounded-lg">
+                <span className="text-secondary font-bold">=</span>
+                <span className="text-4xl font-bold text-primary">{calculation.result}</span>
+              </div>
+            </div>
+          )}
+        </div>
