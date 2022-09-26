@@ -209,3 +209,8 @@ export default CalculationTree;
                 value={startNumber}
                 onChange={(e) => setStartNumber(e.target.value)}
                 placeholder="Enter starting number"
+      await fetchCalculations();
+    } catch (err: any) {
+      setError(err.response?.data?.error || 'Failed to create starting number');
+    } finally {
+      setSubmitLoading(false);
