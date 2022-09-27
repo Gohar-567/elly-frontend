@@ -284,3 +284,11 @@ const CalculationNode: React.FC<CalculationNodeProps> = ({
             </div>
           )}
         </div>
+      case OperationType.ADD: return '➕';
+      case OperationType.SUBTRACT: return '➖';
+      case OperationType.MULTIPLY: return '✖️';
+      case OperationType.DIVIDE: return '➗';
+      default: return '';
+    }
+  };
+
