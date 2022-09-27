@@ -157,3 +157,9 @@ const Auth: React.FC = () => {
               className="w-full px-4 py-3 border border-border rounded-lg bg-white text-primary focus:outline-none focus:ring-2 focus:ring-blue focus:border-transparent transition-all"
               placeholder="Enter your username"
             />
+              setIsLogin(!isLogin);
+              setError('');
+            }}
+            className="text-blue hover:underline font-medium"
+          >
+            {isLogin ? 'Sign up' : 'Sign in'}
