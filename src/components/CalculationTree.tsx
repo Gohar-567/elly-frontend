@@ -214,3 +214,11 @@ export default CalculationTree;
       setError(err.response?.data?.error || 'Failed to create starting number');
     } finally {
       setSubmitLoading(false);
+          </div>
+        )}
+        {calculations.length === 0 ? (
+          <div className="text-center py-16 text-secondary bg-white border border-border rounded-xl shadow-sm">
+            <p className="text-lg">No discussions yet. Start a new one!</p>
+          </div>
+        ) : (
+          <div className="space-y-6">
