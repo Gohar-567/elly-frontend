@@ -71,3 +71,10 @@ const App: React.FC = () => {
         <div className="min-h-screen bg-gray-50">
           <Header />
           <Routes>
+            className="px-6 py-2 bg-primary text-white rounded-full font-bold hover:bg-primary/90 transition-colors text-sm shadow-sm"
+          >
+            Login / Register
+          </Link>
+        )}
+      </div>
+    </header>
