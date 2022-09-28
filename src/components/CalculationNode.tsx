@@ -302,3 +302,13 @@ interface CalculationNodeProps {
   onCalculationAdded: () => void;
   isRoot?: boolean;
 }
+      onCalculationAdded();
+    } catch (err: any) {
+      setError(err.response?.data?.error || 'Failed to add calculation');
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  const getOperationEmoji = (op: OperationType | null): string => {
+    switch (op) {
