@@ -292,3 +292,13 @@ const CalculationNode: React.FC<CalculationNodeProps> = ({
     }
   };
 
+import React, { useState } from 'react';
+import { Calculation, OperationType } from '../types';
+import { calculationsAPI } from '../api';
+import { useAuth } from '../AuthContext';
+
+interface CalculationNodeProps {
+  calculation: Calculation;
+  onCalculationAdded: () => void;
+  isRoot?: boolean;
+}
