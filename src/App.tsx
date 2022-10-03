@@ -78,3 +78,13 @@ const App: React.FC = () => {
         )}
       </div>
     </header>
+
+  const handleLogout = () => {
+    logout();
+    navigate('/');
+  };
+
+  return (
+    <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-border px-6 py-4 flex justify-between items-center shadow-sm">
+      <Link to="/" className="text-xl font-bold text-primary hover:text-primary/90">
+        Discussions
