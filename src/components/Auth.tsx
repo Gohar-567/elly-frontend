@@ -169,3 +169,13 @@ const Auth: React.FC = () => {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+      <div className="bg-white p-8 rounded-2xl border border-border shadow-sm w-full max-w-md">
+        <h2 className="text-2xl font-bold text-primary text-center mb-6">
+          {isLogin ? 'Sign in' : 'Create account'}
+        </h2>
+        <form onSubmit={handleSubmit} className="space-y-4">
+          <div>
+            <label htmlFor="username" className="block mb-2 text-primary text-sm font-medium">
+              Username
+            </label>
+            <input
