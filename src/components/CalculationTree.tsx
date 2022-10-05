@@ -222,3 +222,9 @@ export default CalculationTree;
           </div>
         ) : (
           <div className="space-y-6">
+  const { user, isAuthenticated } = useAuth();
+
+  const fetchCalculations = async () => {
+    try {
+      const data = await calculationsAPI.getAll();
+      setCalculations(data);
