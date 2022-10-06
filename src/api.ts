@@ -51,3 +51,8 @@ export const authAPI = {
     return response.data;
   },
 };
+    const response = await axios.get(`${API_BASE_URL}/calculations`);
+    return response.data;
+  },
+  create: async (data: any) => {
+    const token = localStorage.getItem('token');
