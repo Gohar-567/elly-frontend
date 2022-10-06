@@ -88,3 +88,12 @@ const App: React.FC = () => {
     <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-border px-6 py-4 flex justify-between items-center shadow-sm">
       <Link to="/" className="text-xl font-bold text-primary hover:text-primary/90">
         Discussions
+      </Link>
+      <div className="flex items-center gap-4 text-sm">
+        {isAuthenticated ? (
+          <>
+            <span className="text-secondary">Welcome, <span className="font-semibold text-primary">{user?.username}</span></span>
+            <button 
+              onClick={handleLogout}
+              className="px-4 py-2 border border-gray-300 rounded-full text-primary font-semibold hover:bg-hover transition-colors text-sm"
+            >
