@@ -228,3 +228,10 @@ export default CalculationTree;
     try {
       const data = await calculationsAPI.getAll();
       setCalculations(data);
+        setError('Please enter a valid number');
+        return;
+      }
+
+      await calculationsAPI.create({ number: numValue });
+      setStartNumber('');
+      setShowStartForm(false);
