@@ -179,3 +179,11 @@ const Auth: React.FC = () => {
               Username
             </label>
             <input
+          </button>
+        </p>
+      </div>
+    </div>
+  );
+};
+
+export default Auth;
