@@ -92,3 +92,10 @@ describe('Auth Component', () => {
 
     await waitFor(() => {
       expect(mockLogin).toHaveBeenCalledWith({
+      <AuthProvider>
+        <Auth />
+      </AuthProvider>
+    );
+
+    fireEvent.change(screen.getByLabelText(/username/i), {
+      target: { value: 'testuser' },
