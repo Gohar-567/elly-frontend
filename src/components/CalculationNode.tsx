@@ -312,3 +312,5 @@ interface CalculationNodeProps {
 
   const getOperationEmoji = (op: OperationType | null): string => {
     switch (op) {
+
+export default CalculationNode;
