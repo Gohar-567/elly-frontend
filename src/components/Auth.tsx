@@ -187,3 +187,9 @@ const Auth: React.FC = () => {
 };
 
 export default Auth;
+            disabled={loading}
+            className="w-full py-3 bg-primary text-white rounded-full font-bold hover:bg-primary/90 disabled:bg-gray-300 disabled:text-gray-500 transition-colors shadow-sm"
+          >
+            {loading ? 'Loading...' : isLogin ? 'Sign in' : 'Create account'}
+          </button>
+        </form>
