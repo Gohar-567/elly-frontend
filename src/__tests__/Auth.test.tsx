@@ -99,3 +99,11 @@ describe('Auth Component', () => {
 
     fireEvent.change(screen.getByLabelText(/username/i), {
       target: { value: 'testuser' },
+    expect(screen.getByLabelText(/username/i)).toBeInTheDocument();
+    expect(screen.getByLabelText(/password/i)).toBeInTheDocument();
+  });
+
+  it('switches to register form when clicking register link', () => {
+    render(
+      <AuthProvider>
+        <Auth />
