@@ -97,3 +97,9 @@ const App: React.FC = () => {
               onClick={handleLogout}
               className="px-4 py-2 border border-gray-300 rounded-full text-primary font-semibold hover:bg-hover transition-colors text-sm"
             >
+              Logout
+            </button>
+          </>
+        ) : (
+          <Link 
+            to="/login"
