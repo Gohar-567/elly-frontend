@@ -235,3 +235,8 @@ export default CalculationTree;
       await calculationsAPI.create({ number: numValue });
       setStartNumber('');
       setShowStartForm(false);
+      setError('');
+    } catch (err) {
+      setError('Failed to load calculations');
+      console.error(err);
+    } finally {
