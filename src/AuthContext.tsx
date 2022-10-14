@@ -100,3 +100,8 @@ export const AuthProvider: React.FC<{ children: ReactNode }> = ({ children }) =>
         token, 
         login, 
         logout, 
+  const [token, setToken] = useState<string | null>(null);
+
+  useEffect(() => {
+    const storedToken = localStorage.getItem('token');
+    const storedUser = localStorage.getItem('user');
