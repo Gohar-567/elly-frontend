@@ -314,3 +314,13 @@ interface CalculationNodeProps {
     switch (op) {
 
 export default CalculationNode;
+        {showForm && isAuthenticated && (
+          <form onSubmit={handleSubmit} className="mt-4 bg-gray-50 p-4 rounded-lg">
+            <div className="flex gap-2 mb-3">
+              <select
+                value={operation}
+                onChange={(e) => setOperation(e.target.value as OperationType)}
+                className="px-3 py-2 border border-border rounded-lg bg-white text-primary focus:outline-none focus:ring-2 focus:ring-blue text-sm"
+              >
+                <option value={OperationType.ADD}>➕ Add</option>
+                <option value={OperationType.SUBTRACT}>➖ Subtract</option>
