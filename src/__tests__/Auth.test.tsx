@@ -107,3 +107,9 @@ describe('Auth Component', () => {
     render(
       <AuthProvider>
         <Auth />
+        username: 'testuser',
+        password: 'password123',
+      });
+    });
+  });
+});
