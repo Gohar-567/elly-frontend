@@ -113,3 +113,11 @@ describe('Auth Component', () => {
     });
   });
 });
+  it('renders login form by default', () => {
+    render(
+      <AuthProvider>
+        <Auth />
+      </AuthProvider>
+    );
+
+    expect(screen.getByText('Login')).toBeInTheDocument();
