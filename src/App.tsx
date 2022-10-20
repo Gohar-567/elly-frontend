@@ -103,3 +103,11 @@ const App: React.FC = () => {
         ) : (
           <Link 
             to="/login"
+            <Route path="/" element={<CalculationTree />} />
+            <Route path="/login" element={<Auth />} />
+          </Routes>
+        </div>
+      </Router>
+    </AuthProvider>
+  );
+};
