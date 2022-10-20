@@ -246,3 +246,11 @@ export default CalculationTree;
 
   return (
     <div className="min-h-screen bg-gray-50">
+
+const CalculationTree: React.FC = () => {
+  const [calculations, setCalculations] = useState<Calculation[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState('');
+  const [showStartForm, setShowStartForm] = useState(false);
+  const [startNumber, setStartNumber] = useState('');
+  const [submitLoading, setSubmitLoading] = useState(false);
