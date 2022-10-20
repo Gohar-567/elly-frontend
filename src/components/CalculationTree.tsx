@@ -240,3 +240,9 @@ export default CalculationTree;
       setError('Failed to load calculations');
       console.error(err);
     } finally {
+      </div>
+    );
+  }
+
+  return (
+    <div className="min-h-screen bg-gray-50">
