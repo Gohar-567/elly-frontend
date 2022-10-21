@@ -254,3 +254,11 @@ const CalculationTree: React.FC = () => {
   const [showStartForm, setShowStartForm] = useState(false);
   const [startNumber, setStartNumber] = useState('');
   const [submitLoading, setSubmitLoading] = useState(false);
+                      <div className="flex items-center gap-3">
+                        <div className="w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center font-bold text-lg">
+                          {index + 1}
+                        </div>
+                        <div>
+                          <h3 className="text-lg font-bold text-primary">Discussion #{index + 1}</h3>
+                          <p className="text-xs text-secondary">Started by {calc.username} • {new Date(calc.createdAt).toLocaleString()}</p>
+                        </div>
