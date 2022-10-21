@@ -324,3 +324,12 @@ export default CalculationNode;
               >
                 <option value={OperationType.ADD}>➕ Add</option>
                 <option value={OperationType.SUBTRACT}>➖ Subtract</option>
+                required
+                className="flex-1 px-4 py-2 border border-border rounded-lg bg-white text-primary focus:outline-none focus:ring-2 focus:ring-blue text-sm"
+              />
+              <button 
+                type="submit" 
+                disabled={loading}
+                className="px-4 py-2 bg-blue text-white rounded-full font-semibold hover:bg-blue-hover disabled:bg-gray-300 disabled:text-gray-500 transition-colors text-sm"
+              >
+                {loading ? '...' : 'Reply'}
