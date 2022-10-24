@@ -193,3 +193,12 @@ export default Auth;
             {loading ? 'Loading...' : isLogin ? 'Sign in' : 'Create account'}
           </button>
         </form>
+    } catch (err: any) {
+      setError(err.response?.data?.error || 'An error occurred');
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  return (
+    <div className="flex justify-center items-center min-h-screen bg-gray-50">
