@@ -38,3 +38,9 @@ export enum OperationType {
   MULTIPLY = 'multiply',
   DIVIDE = 'divide',
 }
+export interface Calculation {
+  id: string;
+  userId: string;
+  username: string;
+  parentId: string | null;
+  operation: OperationType | null;
