@@ -333,3 +333,13 @@ export default CalculationNode;
                 className="px-4 py-2 bg-blue text-white rounded-full font-semibold hover:bg-blue-hover disabled:bg-gray-300 disabled:text-gray-500 transition-colors text-sm"
               >
                 {loading ? '...' : 'Reply'}
+    <div className={isRoot ? '' : 'border-l-2 border-blue/20 ml-6 pl-6 mt-4'}>
+      <div className="hover:bg-hover/50 transition-colors rounded-lg p-4">
+        <div className="mb-4">
+          <div className="flex items-center gap-2 mb-3">
+            <div className={`w-8 h-8 rounded-full bg-gradient-to-br ${getGradient(calculation.username)} flex items-center justify-center text-white font-bold text-sm`}>
+              {getInitials(calculation.username)}
+            </div>
+            <div>
+              <div className="font-semibold text-primary text-sm">{calculation.username}</div>
+              <div className="text-xs text-secondary">
