@@ -121,3 +121,12 @@ describe('Auth Component', () => {
     );
 
     expect(screen.getByText('Login')).toBeInTheDocument();
+import { render, screen, fireEvent, waitFor } from '@testing-library/react';
+import Auth from '../components/Auth';
+import { AuthProvider } from '../AuthContext';
+import { authAPI } from '../api';
+
+jest.mock('../api');
+
+const mockLogin = authAPI.login as jest.MockedFunction<typeof authAPI.login>;
+const mockRegister = authAPI.register as jest.MockedFunction<typeof authAPI.register>;
