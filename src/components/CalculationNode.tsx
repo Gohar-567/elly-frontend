@@ -343,3 +343,12 @@ export default CalculationNode;
             <div>
               <div className="font-semibold text-primary text-sm">{calculation.username}</div>
               <div className="text-xs text-secondary">
+                <option value={OperationType.MULTIPLY}>✖️ Multiply</option>
+                <option value={OperationType.DIVIDE}>➗ Divide</option>
+              </select>
+              <input
+                type="number"
+                step="any"
+                value={number}
+                onChange={(e) => setNumber(e.target.value)}
+                placeholder="Enter number"
