@@ -272,3 +272,10 @@ import { calculationsAPI } from '../api';
 import { Calculation } from '../types';
 import { useAuth } from '../AuthContext';
 import CalculationNode from './CalculationNode';
+    }
+  };
+
+  if (loading) {
+    return (
+      <div className="flex justify-center items-center min-h-screen text-secondary">
+        Loading calculations...
