@@ -267,3 +267,8 @@ const CalculationTree: React.FC = () => {
                 <div key={calc.id} className="bg-white border border-border rounded-xl shadow-sm overflow-hidden hover:shadow-md transition-shadow">
                   <div className="bg-gradient-to-r from-blue/5 to-purple/5 border-b border-border px-6 py-4">
                     <div className="flex items-center justify-between">
+import React, { useState, useEffect } from 'react';
+import { calculationsAPI } from '../api';
+import { Calculation } from '../types';
+import { useAuth } from '../AuthContext';
+import CalculationNode from './CalculationNode';
