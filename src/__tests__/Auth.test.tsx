@@ -130,3 +130,9 @@ jest.mock('../api');
 
 const mockLogin = authAPI.login as jest.MockedFunction<typeof authAPI.login>;
 const mockRegister = authAPI.register as jest.MockedFunction<typeof authAPI.register>;
+      </AuthProvider>
+    );
+
+    const registerLink = screen.getByText('Register');
+    fireEvent.click(registerLink);
+
