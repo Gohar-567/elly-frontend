@@ -115,3 +115,12 @@ interface AuthContextType {
   logout: () => void;
   isAuthenticated: boolean;
 }
+    
+    if (storedToken && storedUser) {
+      setToken(storedToken);
+      setUser(JSON.parse(storedUser));
+    }
+  }, []);
+
+  const login = (newToken: string, newUser: User) => {
+    localStorage.setItem('token', newToken);
