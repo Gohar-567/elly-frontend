@@ -352,3 +352,13 @@ export default CalculationNode;
                 value={number}
                 onChange={(e) => setNumber(e.target.value)}
                 placeholder="Enter number"
+                {new Date(calculation.createdAt).toLocaleString()}
+              </div>
+            </div>
+          </div>
+          {calculation.operation ? (
+            <div className="flex items-center gap-3">
+              <div className="flex items-center gap-2 bg-gray-50 px-4 py-2 rounded-lg">
+                <span className="text-secondary font-mono text-xl">{getOperationEmoji(calculation.operation)}</span>
+                <span className="font-bold text-primary text-xl">{calculation.number}</span>
+              </div>
