@@ -293,3 +293,12 @@ import CalculationNode from './CalculationNode';
 };
 
 export default CalculationTree;
+        </div>
+      )}
+
+      <div className="max-w-5xl mx-auto px-4 py-6">
+        {!isAuthenticated && (
+          <div className="mb-6 text-center py-4 bg-blue/5 border border-blue/20 rounded-lg">
+            <p className="text-secondary text-sm">
+              You are viewing in read-only mode. Please login to create discussions.
+            </p>
