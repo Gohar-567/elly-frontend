@@ -279,3 +279,13 @@ import CalculationNode from './CalculationNode';
     return (
       <div className="flex justify-center items-center min-h-screen text-secondary">
         Loading calculations...
+      setLoading(false);
+    }
+  };
+
+  useEffect(() => {
+    fetchCalculations();
+  }, []);
+
+  const handleStartNumber = async (e: React.FormEvent) => {
+    e.preventDefault();
